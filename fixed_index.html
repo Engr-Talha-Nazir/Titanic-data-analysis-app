@@ -4,12 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Titanic Survival Classifier - TensorFlow.js</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"><script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
-</script>
-    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-vis@latest"><script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
-</script>
-    <script src="app.js"><script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
-</script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-vis@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script> <!-- Added PapaParse -->
+    <script src="app.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -155,41 +153,3 @@
                 <span id="threshold-value">0.5</span>
             </div>
             <div id="metrics-output" class="metrics-container">
-                <div class="metric-card">
-                    <h3>Confusion Matrix</h3>
-                    <div id="confusion-matrix"></div>
-                </div>
-                <div class="metric-card">
-                    <h3>Performance Metrics</h3>
-                    <div id="performance-metrics"></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="prediction">
-            <h2>7. Prediction</h2>
-            <button id="predict-btn" onclick="predict()" disabled>Predict on Test Data</button>
-            <div id="prediction-output"></div>
-        </section>
-
-        <section id="export">
-            <h2>8. Export Results</h2>
-            <button id="export-btn" onclick="exportResults()" disabled>Export Results</button>
-            <div id="export-status"></div>
-        </section>
-
-        <section id="deployment">
-            <h2>Deployment Notes</h2>
-            <div class="note">
-                <p>To deploy this application:</p>
-                <ol>
-                    <li>Create a public GitHub repository</li>
-                    <li>Commit index.html and app.js to the repository</li>
-                    <li>Enable GitHub Pages in repository settings (select main branch and root folder)</li>
-                    <li>Your app will be available at: https://[your-username].github.io/[repository-name]</li>
-                </ol>
-            </div>
-        </section>
-    </div>
-</body>
-</html>
